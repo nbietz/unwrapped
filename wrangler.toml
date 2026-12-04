@@ -1,0 +1,9 @@
+# CLI helper for D1 / secrets. Vinext deploy uses cloudflare.config.ts as source of truth.
+name = "unwrapped"
+compatibility_date = "2026-12-04"
+account_id = "22aa44f5cb58477e06de0456bfadd9c0"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "wrapped-reports"
+database_id = "55b10bf8-fca7-46d8-a020-7ac6a230d519"
